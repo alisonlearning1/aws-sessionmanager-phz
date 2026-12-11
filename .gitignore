@@ -1,0 +1,8 @@
+**/.terraform/
+**/terraform.tfstate
+**/terraform.tfstate.*
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfvars
+**/*.tfplan
+phz-target-publish/
